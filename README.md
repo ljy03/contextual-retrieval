@@ -39,6 +39,13 @@ The contextualization step calls Anthropic for each chunk. If you hit 429s:
 - reduce `parallel_threads`
 - add small sleep/retry with exponential backoff
 
+Personal notes (Toby)
+---------------------
+- I keep `parallel_threads` at 1-2 to avoid Anthropic 429s.
+- If `.env` changes aren't picked up, restart the notebook kernel.
+- I usually run baseline → contextual → hybrid → rerank in order.
+- Cached `.pkl` files make reruns fast; delete them to recompute.
+
 Data artifacts
 --------------
 Cached databases are written under `data/`:
