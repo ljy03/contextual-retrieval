@@ -1,0 +1,9 @@
+.env
+.DS_Store
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+data/*/vector_db.pkl
+data/*/contextual_vector_db.pkl
+data/api_keys.py
+Untitled
